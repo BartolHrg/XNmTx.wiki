@@ -14,6 +14,8 @@ example
    | 2nd line
    |no longer part of the text
 ```
+gives " 1st line\n2nd line"  
+
 
 More formally  
 Let `i` = all characters on the line before the starting sequence (in the example above 4 spaces + '|')  
