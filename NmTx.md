@@ -14,7 +14,7 @@ example
    | 2nd line
    |no longer part of the text
 ```
-gives " 1st line\n2nd line"  
+gives `" 1st line\n2nd line"`  
 
 
 More formally  
