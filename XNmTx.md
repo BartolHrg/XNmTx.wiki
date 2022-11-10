@@ -46,7 +46,7 @@ Each child can be accessed by index, or by name (if it has one)
 
 # Nodes
 Has the name, and the body.  
-The body can have children and data.
+The body can have children and data.  
 Ordering of children is significant.  
 Data can be anywhere before, after, or between children.  
 The name is everything between dot(.) and open brace({), but with trimmed whitespace at both ends (and null if empty after trim).  
@@ -100,7 +100,7 @@ Comments cannot appear inside the name of the node or inside a string (because t
 
 # Parsing
 
-Parsing should produce something like the following data structure
+Parsing should produce something like the following data structure  
 ```kt
 class XNmTx {
     data: String | Int | Decimal | Bool | null;
