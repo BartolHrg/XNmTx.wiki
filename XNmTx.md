@@ -12,8 +12,11 @@ Each child can be accessed by index, or by name (if it has one)
     defined like a string in JSON `" 1st line\n2nd line"`  
   * raw (1 line)  
     starts with ':', spans a single line  `: 1st and only line`
-  * raw (multiple lines)
-    explained in NmTx (starting sequence is single ':' (nothing can be on the same line after it), the indentation can only be whitespace)
+  * raw (multiple lines)  
+    implementing NmTx  
+    - starting sequence is single ':' (nothing can be on the same line after it),  
+    - text is aligned with the end,   
+    - the indentation can only be whitespace  
 * number  
   * decimal (float or int)  
     `# -123 456`  
@@ -30,14 +33,14 @@ Each child can be accessed by index, or by name (if it has one)
 ## Examples  
 ```
 .normal string {
-    " 1st line\n2nd line"
+    "1st line\n2nd line"
 }
 .raw single line {
     :1st and only line
 }
 .raw multiple lines {
     :
-      1st line
+     1st line
      2nd line
 }
 \\ numbers and bool are well explained above
@@ -47,7 +50,7 @@ Each child can be accessed by index, or by name (if it has one)
 # Nodes
 Has the name, and the body.  
 The body can have children and data.  
-Ordering of children is significant.  
+Ordering of children is significant (so the children can be accessed either with an index or a name (if they have it)).  
 Data can be anywhere before, after, or between children.  
 The name is everything between dot(.) and open brace({), but with trimmed whitespace at both ends (and null if empty after trim).  
 
